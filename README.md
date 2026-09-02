@@ -36,4 +36,6 @@ To send invoice emails, set `RESEND_API_KEY` and optionally `INVOICE_FROM_EMAIL`
 
 ## Deployment
 
-This project is ready for Vercel deployment as a standard Next.js application.
+This project is ready for Vercel deployment as a standard Next.js application.2
+
+Demo live link
